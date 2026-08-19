@@ -1,0 +1,30 @@
+{
+  "name": "portfolio",
+  "version": "1.0.0",
+  "description": "Sharan Arvind B. - AI/ML Developer Portfolio",
+  "type": "module",
+  "main": "script.js",
+  "scripts": {
+    "dev": "python -m http.server 8000",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/techsharanhub/Portfolio.git"
+  },
+  "keywords": [
+    "portfolio",
+    "ai",
+    "ml",
+    "generative-ai"
+  ],
+  "author": "Sharan Arvind B.",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/techsharanhub/Portfolio/issues"
+  },
+  "homepage": "https://github.com/techsharanhub/Portfolio#readme",
+  "dependencies": {
+    "@vercel/speed-insights": "^2.0.0"
+  }
+}
